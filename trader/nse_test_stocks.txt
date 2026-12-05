@@ -1,0 +1,6 @@
+# Five Nifty 500 tickers for a small NSE scanner test
+RELIANCE
+TCS
+INFY
+HDFCBANK
+ICICIBANK
